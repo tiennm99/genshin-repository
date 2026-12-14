@@ -2,8 +2,8 @@
 
 [![Update](https://github.com/tiennm99/genshin-repository/actions/workflows/update.yml/badge.svg)](https://github.com/tiennm99/genshin-repository/actions/workflows/update.yml)
 ![Live 7.2.0](https://img.shields.io/badge/live-7.2.0-blue)
-![54 versions](https://img.shields.io/badge/versions-54-informational)
-![Last checked 2026-12-13](https://img.shields.io/badge/last%20checked-2026--12--13-success)
+![55 versions](https://img.shields.io/badge/versions-55-informational)
+![Last checked 2026-12-14](https://img.shields.io/badge/last%20checked-2026--12--14-success)
 [![Data license CC BY-NC-SA 4.0](https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE-DATA)
 
 Direct download links and Sophon build data for every Genshin Impact version on the
@@ -17,7 +17,7 @@ files, and HoYoverse does not endorse it.
 | Channel | Version | Live in API (UTC) | Links |
 | --- | --- | --- | --- |
 | Live | **7.2.0** | since 2026-11-04 | [Sophon build and update](docs/versions/7.x.md#720) |
-| Pre-download | none | — | — |
+| Pre-download | **7.3.0** | pre-download since 2026-12-14 | [Sophon build](docs/versions/7.x.md#730) |
 | Newest zip archives | **5.5.0** | 2025-03-26 → 2025-05-06 | [Download links](docs/versions/5.x.md#550) |
 
 "Live in API" is when the scheduled checks of the HoYoverse API saw the version as live. It is
@@ -42,10 +42,11 @@ tables (file links, MD5s, Sophon manifests) on that major's page.
 Columns are explained under [Latest](#latest).
 
 <details>
-<summary><b>Version 7.x</b>: 7.0.0 to 7.2.0 (3 versions) · <a href="docs/versions/7.x.md">full page</a></summary>
+<summary><b>Version 7.x</b>: 7.0.0 to 7.3.0 (4 versions) · <a href="docs/versions/7.x.md">full page</a></summary>
 
 | Version | Live in API (UTC) | Game zip | Sophon | Notes |
 | --- | --- | --- | --- | --- |
+| [7.3.0](docs/versions/7.x.md#730) | pre-download since 2026-12-14 | — | 129.25 GiB | pre-download |
 | [7.2.0](docs/versions/7.x.md#720) | since 2026-11-04 | — | 122.84 GiB | live |
 | [7.1.0](docs/versions/7.x.md#710) | 2026-10-26 → 2026-11-03 | — | 119.50 GiB |  |
 | [7.0.0](docs/versions/7.x.md#700) | — | — | 112.98 GiB |  |
@@ -182,5 +183,5 @@ Code (the Go fetcher and generator): [Apache License 2.0](LICENSE). The data in
 
 ---
 
-Last checked: 2026-12-13 (UTC). Generated from [data/versions.json](data/versions.json) by
+Last checked: 2026-12-14 (UTC). Generated from [data/versions.json](data/versions.json) by
 `go run ./cmd/fetch`; do not edit by hand.

@@ -8465,7 +8465,7 @@
         "api-sophon"
       ],
       "main_first_seen": "2026-11-04",
-      "main_last_seen": "2026-12-13",
+      "main_last_seen": "2026-12-14",
       "pre_download_first_seen": "2026-11-02",
       "pre_download_last_seen": "2026-11-03",
       "sophon": {
@@ -8658,6 +8658,209 @@
                 "uncompressed_size": 498589108,
                 "file_count": 179,
                 "chunk_count": 7
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "version": "7.3.0",
+      "sources": [
+        "api-sophon"
+      ],
+      "pre_download_first_seen": "2026-12-14",
+      "pre_download_last_seen": "2026-12-14",
+      "sophon": {
+        "build_id": "BtRWXiaLg4hN",
+        "manifests": [
+          {
+            "category_id": "10016",
+            "matching_field": "game",
+            "manifest_id": "manifest_dfa2d93d0a011478_31bbfe8ed803d419e20c9b8b5ce93738",
+            "manifest_checksum": "31bbfe8ed803d419e20c9b8b5ce93738",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "stats": {
+              "compressed_size": 138776249395,
+              "uncompressed_size": 142786177719,
+              "file_count": 2871,
+              "chunk_count": 122946
+            }
+          },
+          {
+            "category_id": "10017",
+            "matching_field": "zh-cn",
+            "manifest_id": "manifest_200f54854cbbe565_ca4ed193570f335a8438a6fb37e462c2",
+            "manifest_checksum": "ca4ed193570f335a8438a6fb37e462c2",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "stats": {
+              "compressed_size": 15024120601,
+              "uncompressed_size": 15025752452,
+              "file_count": 181,
+              "chunk_count": 12848
+            }
+          },
+          {
+            "category_id": "10018",
+            "matching_field": "en-us",
+            "manifest_id": "manifest_2aa41a14529f09e0_b9476828cc43d3cd53bbd54a0340b8dc",
+            "manifest_checksum": "b9476828cc43d3cd53bbd54a0340b8dc",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "stats": {
+              "compressed_size": 19415829280,
+              "uncompressed_size": 19417784463,
+              "file_count": 181,
+              "chunk_count": 16516
+            }
+          },
+          {
+            "category_id": "10020",
+            "matching_field": "ja-jp",
+            "manifest_id": "manifest_3a421cdca01b197b_23a784ed1cfa57576b96c16b8a6a0ae5",
+            "manifest_checksum": "23a784ed1cfa57576b96c16b8a6a0ae5",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "stats": {
+              "compressed_size": 17844749445,
+              "uncompressed_size": 17847039918,
+              "file_count": 181,
+              "chunk_count": 15189
+            }
+          },
+          {
+            "category_id": "10019",
+            "matching_field": "ko-kr",
+            "manifest_id": "manifest_7b0d2753a98aeb32_61805d2edf886bb0982a7d61dad54ce8",
+            "manifest_checksum": "61805d2edf886bb0982a7d61dad54ce8",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "stats": {
+              "compressed_size": 15819701978,
+              "uncompressed_size": 15822565840,
+              "file_count": 181,
+              "chunk_count": 13460
+            }
+          }
+        ]
+      },
+      "sophon_patch": {
+        "patch_id": "wnEd03ggr5W5",
+        "build_id": "BtRWXiaLg4hN",
+        "diff_tags": [
+          "7.2.0",
+          "7.1.0"
+        ],
+        "manifests": [
+          {
+            "category_id": "10016",
+            "matching_field": "game",
+            "manifest_id": "manifest_28fc188ee0126e07_f3e0e0889c5f35385474465e6ef0bf27",
+            "manifest_checksum": "f3e0e0889c5f35385474465e6ef0bf27",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10016",
+            "stats_by_from": {
+              "7.1.0": {
+                "compressed_size": 15494760431,
+                "uncompressed_size": 15494760431,
+                "file_count": 2871,
+                "chunk_count": 151
+              },
+              "7.2.0": {
+                "compressed_size": 10508574100,
+                "uncompressed_size": 10508574100,
+                "file_count": 2871,
+                "chunk_count": 96
+              }
+            }
+          },
+          {
+            "category_id": "10017",
+            "matching_field": "zh-cn",
+            "manifest_id": "manifest_a4394edd23b5733d_2314fd8a6a53b24fe5f567d96ed59a44",
+            "manifest_checksum": "2314fd8a6a53b24fe5f567d96ed59a44",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10017",
+            "stats_by_from": {
+              "7.1.0": {
+                "compressed_size": 930327332,
+                "uncompressed_size": 930327332,
+                "file_count": 181,
+                "chunk_count": 14
+              },
+              "7.2.0": {
+                "compressed_size": 490895192,
+                "uncompressed_size": 490895192,
+                "file_count": 181,
+                "chunk_count": 8
+              }
+            }
+          },
+          {
+            "category_id": "10018",
+            "matching_field": "en-us",
+            "manifest_id": "manifest_8b5ae4db60109027_babe9cf4dc4bcb369a93392820d4d906",
+            "manifest_checksum": "babe9cf4dc4bcb369a93392820d4d906",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10018",
+            "stats_by_from": {
+              "7.1.0": {
+                "compressed_size": 1112887203,
+                "uncompressed_size": 1112887203,
+                "file_count": 181,
+                "chunk_count": 15
+              },
+              "7.2.0": {
+                "compressed_size": 582347295,
+                "uncompressed_size": 582347295,
+                "file_count": 181,
+                "chunk_count": 9
+              }
+            }
+          },
+          {
+            "category_id": "10020",
+            "matching_field": "ja-jp",
+            "manifest_id": "manifest_a608ee7d800b3d98_ad817b985058b3409e9ec04a128a7e29",
+            "manifest_checksum": "ad817b985058b3409e9ec04a128a7e29",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10020",
+            "stats_by_from": {
+              "7.1.0": {
+                "compressed_size": 1234493304,
+                "uncompressed_size": 1234493304,
+                "file_count": 181,
+                "chunk_count": 16
+              },
+              "7.2.0": {
+                "compressed_size": 610894223,
+                "uncompressed_size": 610894223,
+                "file_count": 181,
+                "chunk_count": 9
+              }
+            }
+          },
+          {
+            "category_id": "10019",
+            "matching_field": "ko-kr",
+            "manifest_id": "manifest_8542929a1dcc0013_f7210af0b202d3a47ddf86ad874e56ab",
+            "manifest_checksum": "f7210af0b202d3a47ddf86ad874e56ab",
+            "manifest_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5",
+            "data_url_prefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10019",
+            "stats_by_from": {
+              "7.1.0": {
+                "compressed_size": 1019144988,
+                "uncompressed_size": 1019144988,
+                "file_count": 181,
+                "chunk_count": 14
+              },
+              "7.2.0": {
+                "compressed_size": 522148743,
+                "uncompressed_size": 522148743,
+                "file_count": 181,
+                "chunk_count": 9
               }
             }
           }
