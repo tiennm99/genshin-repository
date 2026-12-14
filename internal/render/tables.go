@@ -82,7 +82,7 @@ func writeVersion(b *strings.Builder, v *store.Version, p *page) {
 	}
 }
 
-// status is the line under a version heading: what the daily API checks
+// status is the line under a version heading: what the scheduled API checks
 // saw. The heading itself stays the bare version, so its anchor never moves.
 func status(v *store.Version, p *page) string {
 	var parts []string
@@ -101,7 +101,7 @@ func status(v *store.Version, p *page) string {
 		parts = append(parts, "pre-download from "+v.PreDownloadFirstSeen)
 	}
 	if len(parts) == 0 {
-		return "No daily API check saw this version as live or pre-download."
+		return "No API check saw this version as live or pre-download."
 	}
 	return strings.Join(parts, "; ") + " (UTC)."
 }

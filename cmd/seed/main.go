@@ -1,7 +1,7 @@
 // Command seed imports the upstream history (JRSKelvin/GenshinRepository
 // and JRSKelvin/Genshin-Repository-List, at pinned commits) into
 // data/versions.json and regenerates README.md and docs/versions/. It is a
-// one-off: the daily job never re-reads upstream. Running it again merges
+// one-off: the update job never re-reads upstream. Running it again merges
 // the same data.
 //
 //	go run ./cmd/seed

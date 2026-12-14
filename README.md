@@ -8,7 +8,7 @@
 
 Direct download links and Sophon build data for every Genshin Impact version on the
 global PC client, from 1.3.0 to 7.2.0. A GitHub Actions job checks the official
-HoYoverse API every day and keeps this list and [data/versions.json](data/versions.json)
+HoYoverse API every Tuesday and Thursday and keeps this list and [data/versions.json](data/versions.json)
 current. Every link points to HoYoverse's own servers; this repository hosts no game
 files, and HoYoverse does not endorse it.
 
@@ -20,7 +20,7 @@ files, and HoYoverse does not endorse it.
 | Pre-download | none | — | — |
 | Newest zip archives | **5.5.0** | 2025-03-26 → 2025-05-06 | [Download links](docs/versions/5.x.md#550) |
 
-"Live in API" is when daily checks of the HoYoverse API saw the version as live. It is
+"Live in API" is when the scheduled checks of the HoYoverse API saw the version as live. It is
 not the release date. The checks cover 2023-03-17 to 2025-05-06, and since 2026-10-26;
 `—` means no check saw the version. "Game zip" and "Sophon" are the download size of the
 game data alone (voice packs are extra); `—` there means no archive or an unknown size.

@@ -46,7 +46,7 @@ type page struct {
 	Oldest         string
 	Count          int
 	Date           string // newest date in the store
-	Coverage       string // date ranges the daily checks cover
+	Coverage       string // date ranges the scheduled checks cover
 	Majors         []*major
 	Latest         []latestRow
 }
@@ -292,9 +292,10 @@ func deadNotes(v *store.Version) []string {
 	return []string{plural(total, "link")}
 }
 
-// coverage describes the date ranges in which daily checks saw a live
+// coverage describes the date ranges in which scheduled checks saw a live
 // version, such as "2023-03-17 to 2025-05-06, and since 2026-10-26". A gap of
-// more than one day between two live versions splits the ranges.
+// more than a week between two live versions splits the ranges, since the
+// checks run at most five days apart.
 func coverage(s *store.Store, latest string) string {
 	type span struct{ from, to string }
 	var spans []span
@@ -325,14 +326,14 @@ func coverage(s *store.Store, latest string) string {
 	return strings.Join(parts[:len(parts)-1], ", ") + ", and " + parts[len(parts)-1]
 }
 
-// after reports whether date b is more than one day after date a.
+// after reports whether date b is more than a week after date a.
 func after(a, b string) bool {
 	ta, err1 := time.Parse(time.DateOnly, a)
 	tb, err2 := time.Parse(time.DateOnly, b)
 	if err1 != nil || err2 != nil {
 		return b > a
 	}
-	return tb.Sub(ta) > 24*time.Hour
+	return tb.Sub(ta) > 7*24*time.Hour
 }
 
 // indexTable renders the version index of m; prefix is the page the version

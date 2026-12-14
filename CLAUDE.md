@@ -2,7 +2,7 @@
 
 Download links and Sophon build data for every Genshin Impact (global PC)
 version. A Go fetcher updates `data/versions.json` from the HoYoverse API
-daily and regenerates `README.md` and `docs/versions/`.
+twice a week and regenerates `README.md` and `docs/versions/`.
 
 ## Commands
 
@@ -17,10 +17,10 @@ daily and regenerates `README.md` and `docs/versions/`.
 - `internal/store`: data model, merge rules, canonical JSON
 - `internal/hoyo`: API client (getGamePackages, getGameBranches, getBuild, POST getPatchBuild) and `Sync`
 - `internal/upstream`: parser for JRSKelvin's Markdown lists and API snapshots
-- `internal/linkcheck`: HEAD check of every archive link, run by `fetch` daily and by `seed`
+- `internal/linkcheck`: HEAD check of every archive link, run by every `fetch` and by `seed`
 - `internal/render`: README and `docs/versions/<N>.x.md` renderer; page shells in `*.md.tmpl`, tables in `tables.go`
 - `docs/download-guide.md`, `docs/sophon.md`, `docs/data.md`: hand-written guides (no store data)
-- `.github/workflows/update.yml`: daily fetch and bot commit; `ci.yml`: vet, lint, test, build, generated-files sync
+- `.github/workflows/update.yml`: fetch and bot commit on Tuesdays and Thursdays; `ci.yml`: vet, lint, test, build, generated-files sync
 
 ## Rules
 

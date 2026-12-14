@@ -4,7 +4,7 @@
 
 [`data/versions.json`](../data/versions.json) is the single source of this
 repository. The README and every page under [versions/](versions/) are
-generated from it by `go run ./cmd/fetch`, and a daily GitHub Actions job
+generated from it by `go run ./cmd/fetch`, and a GitHub Actions job on Tuesdays and Thursdays
 merges the official HoYoverse API answer into it.
 
 ## Rules
@@ -16,7 +16,7 @@ merges the official HoYoverse API answer into it.
   game parts, then voice-over packs; patches sort newest `from` first. The
   JSON uses two-space indents and ends with a newline, so unchanged data
   gives a byte-identical file and every diff is a real change.
-- **Dates are UTC days** (`YYYY-MM-DD`) on which a daily API check saw the
+- **Dates are UTC days** (`YYYY-MM-DD`) on which an API check saw the
   version. They are not release dates (see [Dates](#dates)).
 
 ## Top level
@@ -52,7 +52,7 @@ Optional fields are left out when empty.
 | `md5` | string | Lower-case MD5 as published by the API or upstream list |
 | `size` | int | Download size in bytes (the served `Content-Length` when known) |
 | `decompressed_size` | int | Unpacked size in bytes |
-| `http_status` | int | Answer of the last link check (run daily); absent if never checked; anything but 200 is a dead link. Only 200, 404 and 410 are recorded: other answers, such as the occasional 400 the CDN gives for large archives, keep the previous status |
+| `http_status` | int | Answer of the last link check (run with every update); absent if never checked; anything but 200 is a dead link. Only 200, 404 and 410 are recorded: other answers, such as the occasional 400 the CDN gives for large archives, keep the previous status |
 | `md5_size` | int | Size the MD5 was published for, set only when it differs from `size`: the MD5 then likely describes another upload |
 
 ## Patch
@@ -98,11 +98,12 @@ disk), `file_count` and `chunk_count`.
 
 ## Dates
 
-The `*_seen` dates record what a daily check observed, so they bound the
+The `*_seen` dates record what a check observed, so they bound the
 release date but are not it. The upstream snapshots start on 2023-03-17
 (3.5.0 shows that day, though it shipped earlier) and their live-version data
 stops at 5.5.0, when HoYoverse froze the zip API. This repository's own
-daily check started on 2026-10-26. Versions in between (5.6.0 to 7.0.0) were
+check started on 2026-10-26, daily until 2026-12-14 and on Tuesdays and
+Thursdays since. Versions in between (5.6.0 to 7.0.0) were
 recorded through a Sophon backfill and carry no dates.
 
 ## Using the data

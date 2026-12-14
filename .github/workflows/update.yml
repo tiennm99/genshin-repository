@@ -2,9 +2,13 @@ name: Update
 
 on:
   schedule:
-    # Version updates go live after maintenance from 06:00 to about 11:00
-    # UTC+8 (22:00-03:00 UTC), so run one hour after it ends: 04:00 UTC.
-    - cron: '0 4 * * *'
+    # A version ships every six weeks: pre-download opens on a Monday and the
+    # update goes live on the Wednesday after maintenance ends around 03:00
+    # UTC. Tuesday 00:00 UTC sees the pre-download and Thursday 00:00 UTC the
+    # live version; an off-schedule version waits at most five days.
+    # GitHub starts scheduled runs late under load, often by hours around
+    # 00:00 UTC, and may drop one; nothing here depends on the exact time.
+    - cron: '0 0 * * 2,4'
   workflow_dispatch:
     inputs:
       backfill:
@@ -57,7 +61,7 @@ jobs:
               echo "no changes"
               exit 0
             fi
-            git commit -m "chore(data): daily update"
+            git commit -m "chore(data): update"
             if git push; then
               exit 0
             fi

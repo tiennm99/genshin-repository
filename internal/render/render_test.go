@@ -124,7 +124,7 @@ func TestReadmeOrderAndSize(t *testing.T) {
 		t.Error("README does not end with exactly one newline after the footer")
 	}
 
-	// The daily job runs these tests before fetching, so the real-data budget
+	// The update job runs these tests before fetching, so the real-data budget
 	// leaves room for decades of new versions (about 150 bytes each) and
 	// only catches detail tables leaking back into the README.
 	if f := realData(t); len(f["README.md"]) >= 60_000 {
@@ -315,7 +315,7 @@ func TestMajorPageContent(t *testing.T) {
 			"Last checked: 2026-10-26 (UTC)",
 		},
 		"docs/versions/6.x.md": {
-			"## 6.0.0\n\nNo daily API check saw this version as live or pre-download.\n",
+			"## 6.0.0\n\nNo API check saw this version as live or pre-download.\n",
 			"Only the full build is recorded",
 		},
 		"docs/versions/5.x.md": {
@@ -400,6 +400,22 @@ func TestDiffDir(t *testing.T) {
 	} {
 		if got := diffDir(tc.ms); got != tc.want {
 			t.Errorf("diffDir = %q, want %q", got, tc.want)
+		}
+	}
+}
+
+func TestAfterAllowsCheckGaps(t *testing.T) {
+	for _, c := range []struct {
+		a, b string
+		want bool
+	}{
+		{"2026-12-15", "2026-12-17", false}, // Tuesday to Thursday
+		{"2026-12-17", "2026-12-22", false}, // Thursday to Tuesday
+		{"2026-12-17", "2026-12-24", false}, // one dropped run
+		{"2025-05-06", "2026-10-26", true},  // real gap in the checks
+	} {
+		if got := after(c.a, c.b); got != c.want {
+			t.Errorf("after(%s, %s) = %v, want %v", c.a, c.b, got, c.want)
 		}
 	}
 }

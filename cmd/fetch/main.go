@@ -1,7 +1,7 @@
 // Command fetch queries the HoYoverse APIs, merges the answers into
 // data/versions.json and regenerates README.md and docs/versions/.
 //
-//	go run ./cmd/fetch                     daily update, including a link check
+//	go run ./cmd/fetch                     scheduled update, including a link check
 //	go run ./cmd/fetch -check-links=false  skip the link check
 //	go run ./cmd/fetch -backfill           also probe Sophon builds of all older versions
 //	go run ./cmd/fetch -render-only        only regenerate README.md and docs/versions/
