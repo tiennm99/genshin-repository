@@ -12,6 +12,10 @@ import (
 func TestCheck(t *testing.T) {
 	retryDelay = 0
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.URL.Query().Get("linkcheck") == "" {
+			// A request without the cache-busting query reads a stale copy.
+			return
+		}
 		switch r.URL.Path {
 		case "/live", "/revived":
 			w.Header().Set("Content-Length", "42")
