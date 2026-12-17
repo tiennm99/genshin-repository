@@ -8669,6 +8669,8 @@
       "sources": [
         "api-sophon"
       ],
+      "main_first_seen": "2026-12-17",
+      "main_last_seen": "2026-12-17",
       "pre_download_first_seen": "2026-12-14",
       "pre_download_last_seen": "2026-12-15",
       "sophon": {
